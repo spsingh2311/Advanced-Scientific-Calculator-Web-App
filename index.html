@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iPhone Calculator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+    <div class="display">
+        <input type="text" class="screen" readonly>
+    </div>
+
+    <div class="buttons">
+        <button class="btn gray clear">AC</button>
+        <button class="btn gray delete">DC</button>
+        <button class="btn gray">%</button>
+        <button class="btn orange operator">/</button>
+
+        <button class="btn dark">7</button>
+        <button class="btn dark">8</button>
+        <button class="btn dark">9</button>
+        <button class="btn orange operator">*</button>
+
+        <button class="btn dark">4</button>
+        <button class="btn dark">5</button>
+        <button class="btn dark">6</button>
+        <button class="btn orange operator">-</button>
+
+        <button class="btn dark">1</button>
+        <button class="btn dark">2</button>
+        <button class="btn dark">3</button>
+        <button class="btn orange operator">+</button>
+
+        <button class="btn dark zero">0</button>
+        <button class="btn dark">.</button>
+        <button class="btn orange equal">=</button>
+        <button id="themeToggle" class="theme-btn">🌙</button>
+        <button class="btn dark">sin</button>
+<button class="btn dark">cos</button>
+<button class="btn dark">tan</button>
+<button class="btn dark">√</button>
+   
+    </div>
+
+    <div class="history">
+        <h3>History</h3>
+        <ul class="history-list"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
